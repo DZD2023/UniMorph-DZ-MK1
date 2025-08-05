@@ -1,0 +1,12 @@
+# Build & Cache Files
+__pycache__/
+*.pyc
+*.log
+build/
+dist/
+*.stl
+*.step
+*.3mf
+.DS_Store
+.idea/
+.vscode/
